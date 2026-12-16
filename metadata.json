@@ -1,0 +1,6 @@
+{
+  "name": "DATA TRUST — Enterprise Intelligence Platform",
+  "description": "An Intelligent Enterprise Data Trust and Self-Healing Platform with Adaptive Machine Learning and Predictive Resource Optimization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
